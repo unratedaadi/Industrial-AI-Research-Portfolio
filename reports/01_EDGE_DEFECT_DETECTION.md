@@ -35,7 +35,7 @@ Three official KolektorSDD folds were fit independently at 256 pixels, seed 42. 
 | EfficientAD | 1 | .686 | .765 | .557 | 17/18 |
 | EfficientAD | 2 | .519 | .774 | .605 | 15/16 |
 
-Fold 0 median Mac CPU latency was 99.1 ms for PatchCore and 113.8 ms for EfficientAD. Timing across folds is not directly comparable because environments differed. PatchCore fold-0 inference at 224/256/320 pixels gave image AUROC .780/.858/.819, respectively; this changes inference resolution without retraining. EfficientAD 224 pixels failed architecturally. Synthetic brightness/contrast edits shifted error rates, especially under a fixed threshold. See [research findings](../../reports/RESEARCH_FINDINGS.md) for complete conditions and artifacts.
+Fold 0 median Mac CPU latency was 99.1 ms for PatchCore and 113.8 ms for EfficientAD. Timing across folds is not directly comparable because environments differed. PatchCore fold-0 inference at 224/256/320 pixels gave image AUROC .780/.858/.819, respectively; this changes inference resolution without retraining. EfficientAD 224 pixels failed architecturally. Synthetic brightness/contrast edits shifted error rates, especially under a fixed threshold. See [research findings](../evidence/defectvision/RESEARCH_FINDINGS.md) for complete conditions and artifacts.
 
 ## Interpretation and limits
 
